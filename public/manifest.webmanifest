@@ -1,0 +1,17 @@
+{
+  "name": "DEVQUEST — RPG Software Development Platform",
+  "short_name": "DEVQUEST",
+  "description": "16-bit RPG software development learning platform with Monaco IDE, automated grading, and offline IndexedDB storage.",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#0b101b",
+  "theme_color": "#0b101b",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

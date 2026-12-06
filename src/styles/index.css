@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #0b101b;
+    color: #f1f5f9;
+    font-family: Inter, system-ui, -apple-system, sans-serif;
+  }
+
+  /* Subtle custom scrollbars for IDE & RPG panels */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0f172a;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #475569;
+  }
+}
+
+.pixel-canvas {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.rpg-panel {
+  background: linear-gradient(180deg, rgba(23, 32, 51, 0.96) 0%, rgba(15, 23, 42, 0.98) 100%);
+  border: 2px solid #2e405e;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.rpg-dialogue-box {
+  background: rgba(11, 16, 27, 0.96);
+  border: 3px solid #38bdf8;
+  box-shadow: 0 0 0 2px #0b101b, 0 12px 32px rgba(0, 0, 0, 0.7);
+}
